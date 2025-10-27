@@ -1,0 +1,29 @@
+[2025-10-24T18:47:35.311-0400] {processor.py:186} INFO - Started process (PID=30372) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-10-24T18:47:35.312-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-10-24T18:47:35.312-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:35.312-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-10-24T18:47:35.320-0400] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-10-24T18:47:35.421-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:35.420-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG:example_bash_operator
+[2025-10-24T18:47:35.426-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:35.425-0400] {override.py:1900} INFO - Created Permission View: can read on DAG:example_bash_operator
+[2025-10-24T18:47:35.429-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:35.429-0400] {override.py:1900} INFO - Created Permission View: can edit on DAG:example_bash_operator
+[2025-10-24T18:47:35.432-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:35.432-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:example_bash_operator
+[2025-10-24T18:47:35.435-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:35.435-0400] {override.py:1900} INFO - Created Permission View: can read on DAG Run:example_bash_operator
+[2025-10-24T18:47:35.437-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:35.437-0400] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:example_bash_operator
+[2025-10-24T18:47:35.440-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:35.440-0400] {override.py:1900} INFO - Created Permission View: can create on DAG Run:example_bash_operator
+[2025-10-24T18:47:35.440-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:35.440-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:47:35.446-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:35.446-0400] {dag.py:3262} INFO - Creating ORM DAG for example_bash_operator
+[2025-10-24T18:47:35.450-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:35.450-0400] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T18:47:35.458-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py took 0.149 seconds
+[2025-10-24T18:50:48.468-0400] {processor.py:186} INFO - Started process (PID=31259) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-10-24T18:50:48.469-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-10-24T18:50:48.470-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:48.470-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-10-24T18:50:48.477-0400] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-10-24T18:50:48.531-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:48.531-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:50:48.542-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:48.542-0400] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T18:50:48.552-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py took 0.085 seconds
+[2025-10-24T18:54:03.419-0400] {processor.py:186} INFO - Started process (PID=32133) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-10-24T18:54:03.420-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py for tasks to queue
+[2025-10-24T18:54:03.421-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:54:03.421-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-10-24T18:54:03.428-0400] {processor.py:925} INFO - DAG(s) 'example_bash_operator' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py
+[2025-10-24T18:54:03.481-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:54:03.481-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:54:03.491-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:54:03.491-0400] {dag.py:4180} INFO - Setting next_dagrun for example_bash_operator to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T18:54:03.501-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_bash_operator.py took 0.083 seconds

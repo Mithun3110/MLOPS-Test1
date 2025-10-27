@@ -1,0 +1,31 @@
+{
+  "content": "Engineering at GitLab follows a set of best practices that ensure we deliver high-quality software efficiently. We use GitLab itself for all our development work, practicing what we call dogfooding. Our development process includes code reviews, automated testing, and continuous integration and deployment. We believe in iteration over perfection, shipping small changes frequently rather than waiting for perfect solutions. Every engineer has the autonomy to make decisions and drive improvements. We value boring solutions that work over complex ones that might break. Documentation is a first-class citizen in our engineering culture, and we maintain high standards for code quality while moving fast.",
+  "segments": [
+    {
+      "start_time": 0,
+      "end_time": 60,
+      "text": "Engineering at GitLab follows a set of best practices that ensure we deliver high-quality software efficiently. We use GitLab itself for all our development work, practicing what we call dogfooding. Our development process includes code reviews, automated testing, and continuous integration and deployment. We believe in iteration over perfection, shi",
+      "word_count": 50
+    },
+    {
+      "start_time": 60,
+      "end_time": 120,
+      "text": "pping small changes frequently rather than waiting for perfect solutions. Every engineer has the autonomy to make decisions and drive improvements. We value boring solutions that work over complex ones that might break. Documentation is a first-class citizen in our engineering culture, and we maintain high standards for code quality while moving fast.",
+      "word_count": 53
+    }
+  ],
+  "metadata": {
+    "video_id": "mock_003",
+    "title": "GitLab Engineering Practices",
+    "url": "https://youtube.com/watch?v=mock_003",
+    "fetched_at": "2025-10-24T18:32:47.731929",
+    "source": "youtube_mock"
+  },
+  "transcript_info": {
+    "duration_seconds": 120,
+    "language": "en",
+    "segment_count": 2,
+    "total_words": 102,
+    "is_mock": true
+  }
+}

@@ -1,0 +1,45 @@
+[2025-10-24T18:45:27.110-0400] {processor.py:186} INFO - Started process (PID=29762) to work on /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:45:27.111-0400] {processor.py:914} INFO - Processing file /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py for tasks to queue
+[2025-10-24T18:45:27.111-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:27.111-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:45:27.136-0400] {processor.py:925} INFO - DAG(s) 'onboarding_data_pipeline' retrieved from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:45:27.251-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:27.251-0400] {override.py:1900} INFO - Created Permission View: can edit on DAG:onboarding_data_pipeline
+[2025-10-24T18:45:27.255-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:27.255-0400] {override.py:1900} INFO - Created Permission View: can read on DAG:onboarding_data_pipeline
+[2025-10-24T18:45:27.258-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:27.258-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG:onboarding_data_pipeline
+[2025-10-24T18:45:27.262-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:27.262-0400] {override.py:1900} INFO - Created Permission View: can read on DAG Run:onboarding_data_pipeline
+[2025-10-24T18:45:27.264-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:27.264-0400] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:onboarding_data_pipeline
+[2025-10-24T18:45:27.267-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:27.267-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:onboarding_data_pipeline
+[2025-10-24T18:45:27.270-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:27.270-0400] {override.py:1900} INFO - Created Permission View: can create on DAG Run:onboarding_data_pipeline
+[2025-10-24T18:45:27.270-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:27.270-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:45:27.276-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:27.276-0400] {dag.py:3262} INFO - Creating ORM DAG for onboarding_data_pipeline
+[2025-10-24T18:45:27.282-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:27.282-0400] {dag.py:4180} INFO - Setting next_dagrun for onboarding_data_pipeline to 2025-10-26 00:00:00+00:00, run_after=2025-11-02 00:00:00+00:00
+[2025-10-24T18:45:27.291-0400] {processor.py:208} INFO - Processing /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py took 0.182 seconds
+[2025-10-24T18:47:39.317-0400] {processor.py:186} INFO - Started process (PID=30391) to work on /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:47:39.319-0400] {processor.py:914} INFO - Processing file /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py for tasks to queue
+[2025-10-24T18:47:39.319-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:39.319-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:47:39.339-0400] {processor.py:925} INFO - DAG(s) 'onboarding_data_pipeline' retrieved from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:47:39.390-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:39.390-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:47:39.409-0400] {processor.py:208} INFO - Processing /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py took 0.094 seconds
+[2025-10-24T18:49:17.133-0400] {processor.py:186} INFO - Started process (PID=30856) to work on /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:49:17.135-0400] {processor.py:914} INFO - Processing file /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py for tasks to queue
+[2025-10-24T18:49:17.136-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:49:17.136-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:49:17.157-0400] {processor.py:925} INFO - DAG(s) 'onboarding_data_pipeline' retrieved from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:49:17.207-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:49:17.207-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:49:17.225-0400] {processor.py:208} INFO - Processing /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py took 0.094 seconds
+[2025-10-24T18:50:52.706-0400] {processor.py:186} INFO - Started process (PID=31281) to work on /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:50:52.707-0400] {processor.py:914} INFO - Processing file /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py for tasks to queue
+[2025-10-24T18:50:52.708-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:52.708-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:50:52.729-0400] {processor.py:925} INFO - DAG(s) 'onboarding_data_pipeline' retrieved from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:50:52.782-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:52.782-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:50:52.802-0400] {processor.py:208} INFO - Processing /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py took 0.097 seconds
+[2025-10-24T18:52:29.362-0400] {processor.py:186} INFO - Started process (PID=31695) to work on /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:52:29.364-0400] {processor.py:914} INFO - Processing file /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py for tasks to queue
+[2025-10-24T18:52:29.365-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:52:29.364-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:52:29.384-0400] {processor.py:925} INFO - DAG(s) 'onboarding_data_pipeline' retrieved from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T18:52:29.434-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:52:29.434-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:52:29.454-0400] {processor.py:208} INFO - Processing /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py took 0.093 seconds
+[2025-10-24T19:52:39.973-0400] {processor.py:186} INFO - Started process (PID=32175) to work on /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T19:52:39.975-0400] {processor.py:914} INFO - Processing file /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py for tasks to queue
+[2025-10-24T19:52:39.975-0400] {logging_mixin.py:190} INFO - [2025-10-24T19:52:39.975-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T19:52:39.995-0400] {processor.py:925} INFO - DAG(s) 'onboarding_data_pipeline' retrieved from /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py
+[2025-10-24T19:52:40.044-0400] {logging_mixin.py:190} INFO - [2025-10-24T19:52:40.044-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T19:52:40.062-0400] {processor.py:208} INFO - Processing /Users/mithundineshkumar/Documents/Development/MLOps/Project/Test 2/data-pipeline/airflow/dags/main_pipeline_dag.py took 0.090 seconds

@@ -1,0 +1,29 @@
+[2025-10-24T18:47:15.973-0400] {processor.py:186} INFO - Started process (PID=30271) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-24T18:47:15.974-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-24T18:47:15.974-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:15.974-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-24T18:47:16.060-0400] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-24T18:47:16.149-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:16.148-0400] {override.py:1900} INFO - Created Permission View: can read on DAG:example_dag_decorator
+[2025-10-24T18:47:16.153-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:16.153-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG:example_dag_decorator
+[2025-10-24T18:47:16.156-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:16.156-0400] {override.py:1900} INFO - Created Permission View: can edit on DAG:example_dag_decorator
+[2025-10-24T18:47:16.160-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:16.160-0400] {override.py:1900} INFO - Created Permission View: can read on DAG Run:example_dag_decorator
+[2025-10-24T18:47:16.162-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:16.162-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:example_dag_decorator
+[2025-10-24T18:47:16.165-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:16.165-0400] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:example_dag_decorator
+[2025-10-24T18:47:16.167-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:16.167-0400] {override.py:1900} INFO - Created Permission View: can create on DAG Run:example_dag_decorator
+[2025-10-24T18:47:16.168-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:16.168-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:47:16.173-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:16.173-0400] {dag.py:3262} INFO - Creating ORM DAG for example_dag_decorator
+[2025-10-24T18:47:16.174-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:16.174-0400] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-24T18:47:16.182-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.210 seconds
+[2025-10-24T18:50:30.839-0400] {processor.py:186} INFO - Started process (PID=31181) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-24T18:50:30.840-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-24T18:50:30.841-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:30.841-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-24T18:50:30.927-0400] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-24T18:50:31.034-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:31.034-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:50:31.039-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:31.039-0400] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-24T18:50:31.049-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.212 seconds
+[2025-10-24T18:53:43.918-0400] {processor.py:186} INFO - Started process (PID=32024) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-24T18:53:43.919-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py for tasks to queue
+[2025-10-24T18:53:43.920-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:53:43.920-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-24T18:53:44.000-0400] {processor.py:925} INFO - DAG(s) 'example_dag_decorator' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py
+[2025-10-24T18:53:44.106-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:53:44.106-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:53:44.111-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:53:44.111-0400] {dag.py:4180} INFO - Setting next_dagrun for example_dag_decorator to None, run_after=None
+[2025-10-24T18:53:44.121-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_dag_decorator.py took 0.205 seconds

@@ -1,0 +1,31 @@
+{
+  "content": "Welcome to GitLab! Our onboarding process is designed to help you succeed from day one. During your first week, you'll have access to our comprehensive handbook, which contains everything you need to know about working at GitLab. You'll meet with your manager and team members through video calls, and you'll be assigned an onboarding buddy who can answer questions and help you navigate your first few weeks. We believe in learning by doing, so you'll start contributing to real projects right away. Our onboarding includes training on our tools, understanding our development workflow, and getting familiar with our communication practices. Remember, everyone at GitLab is here to help you succeed.",
+  "segments": [
+    {
+      "start_time": 0,
+      "end_time": 60,
+      "text": "Welcome to GitLab! Our onboarding process is designed to help you succeed from day one. During your first week, you'll have access to our comprehensive handbook, which contains everything you need to know about working at GitLab. You'll meet with your manager and team members through video calls, and you'll be assigned an onboarding buddy who can a",
+      "word_count": 58
+    },
+    {
+      "start_time": 60,
+      "end_time": 120,
+      "text": "nswer questions and help you navigate your first few weeks. We believe in learning by doing, so you'll start contributing to real projects right away. Our onboarding includes training on our tools, understanding our development workflow, and getting familiar with our communication practices. Remember, everyone at GitLab is here to help you succeed.",
+      "word_count": 53
+    }
+  ],
+  "metadata": {
+    "video_id": "mock_002",
+    "title": "GitLab Onboarding Process",
+    "url": "https://youtube.com/watch?v=mock_002",
+    "fetched_at": "2025-10-24T18:32:47.731073",
+    "source": "youtube_mock"
+  },
+  "transcript_info": {
+    "duration_seconds": 120,
+    "language": "en",
+    "segment_count": 2,
+    "total_words": 110,
+    "is_mock": true
+  }
+}

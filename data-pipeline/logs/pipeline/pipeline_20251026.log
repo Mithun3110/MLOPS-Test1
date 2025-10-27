@@ -1,0 +1,40 @@
+2025-10-26 20:04:02 - pipeline - INFO - GitLab Handbook Scraper initialized. Base URL: https://handbook.gitlab.com/
+2025-10-26 20:04:02 - pipeline - INFO - Starting GitLab Handbook scraping
+2025-10-26 20:04:02 - pipeline - INFO - Scraping section: https://handbook.gitlab.com/handbook/
+2025-10-26 20:04:02 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/
+2025-10-26 20:04:04 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_99228bc2.json
+2025-10-26 20:04:04 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/support/workflows/gitlab-com_customizations/
+2025-10-26 20:04:06 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_4e7a3375.json
+2025-10-26 20:04:06 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/customer-success/professional-services-engineering/professional-services-delivery-methodology/discovery/
+2025-10-26 20:04:08 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_6225e30c.json
+2025-10-26 20:04:08 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/security/information-system-contingency-plan-iscp/
+2025-10-26 20:04:10 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_c03ef0ba.json
+2025-10-26 20:04:10 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/enterprise-data/how-we-work/calendar/
+2025-10-26 20:04:12 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_846467fa.json
+2025-10-26 20:04:12 - pipeline - INFO - Scraped 5 pages from /handbook/
+2025-10-26 20:04:12 - pipeline - INFO - Scraping section: https://handbook.gitlab.com/handbook/values/
+2025-10-26 20:04:12 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/values/
+2025-10-26 20:04:14 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_950e4bc7.json
+2025-10-26 20:04:14 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/security/product-security/vulnerability-management/lifecycle/
+2025-10-26 20:04:16 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_ab0ce1c9.json
+2025-10-26 20:04:16 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/enterprise-data/platform/python-tool-package-management/
+2025-10-26 20:04:17 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_29d31047.json
+2025-10-26 20:04:18 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/security/customer-support-operations/docs/zendesk-salesforce-sync/partner-sync/
+2025-10-26 20:04:19 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_df8c03f0.json
+2025-10-26 20:04:19 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/engineering/careers/matrix/development/intermediate/
+2025-10-26 20:04:21 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_dc124b0a.json
+2025-10-26 20:04:21 - pipeline - INFO - Scraped 5 pages from /handbook/values/
+2025-10-26 20:04:21 - pipeline - INFO - Scraping section: https://handbook.gitlab.com/handbook/company/
+2025-10-26 20:04:21 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/company/
+2025-10-26 20:04:23 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_b475ac58.json
+2025-10-26 20:04:23 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/support/workflows/namesquatting_policy/
+2025-10-26 20:04:25 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_16ae51bc.json
+2025-10-26 20:04:25 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/marketing/digital-experience/foundations-agenda/
+2025-10-26 20:04:26 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_1e245448.json
+2025-10-26 20:04:27 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/security/corporate/systems/yubikey/2fa/okta/
+2025-10-26 20:04:28 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_164496a6.json
+2025-10-26 20:04:28 - pipeline - INFO - Scraping: https://handbook.gitlab.com/handbook/marketing/inbound-marketing/search-marketing/sitebulb/
+2025-10-26 20:04:30 - pipeline - INFO - Saved document to data-pipeline/data/raw/handbook/handbook_3c3febe2.json
+2025-10-26 20:04:30 - pipeline - INFO - Scraped 5 pages from /handbook/company/
+2025-10-26 20:04:30 - pipeline - INFO - Scraping complete! Total pages: 15, Failed: 0
+2025-10-26 20:04:30 - pipeline - INFO - Summary saved to data-pipeline/data/raw/handbook/scraping_summary.json

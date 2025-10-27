@@ -1,0 +1,12 @@
+{
+  "total_pages": 15,
+  "failed_pages": 0,
+  "sections_scraped": [
+    "/handbook/",
+    "/handbook/values/",
+    "/handbook/company/"
+  ],
+  "scraped_at": "2025-10-26T20:04:30.691320",
+  "duration_seconds": 28.36173105239868,
+  "failed_urls": []
+}

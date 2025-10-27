@@ -1,0 +1,13 @@
+{
+  "total_videos": 3,
+  "successfully_processed": 3,
+  "failed": 0,
+  "processed_videos": [
+    "mock_001",
+    "mock_002",
+    "mock_003"
+  ],
+  "failed_videos": [],
+  "processed_at": "2025-10-24T18:32:47.732514",
+  "is_mock_data": true
+}

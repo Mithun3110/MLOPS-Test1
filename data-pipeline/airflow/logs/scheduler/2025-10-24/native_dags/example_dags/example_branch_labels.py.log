@@ -1,0 +1,29 @@
+[2025-10-24T18:47:26.435-0400] {processor.py:186} INFO - Started process (PID=30319) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-10-24T18:47:26.435-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-10-24T18:47:26.436-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:26.436-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-10-24T18:47:26.441-0400] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-10-24T18:47:26.538-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:26.537-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG:example_branch_labels
+[2025-10-24T18:47:26.543-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:26.543-0400] {override.py:1900} INFO - Created Permission View: can read on DAG:example_branch_labels
+[2025-10-24T18:47:26.547-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:26.547-0400] {override.py:1900} INFO - Created Permission View: can edit on DAG:example_branch_labels
+[2025-10-24T18:47:26.552-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:26.552-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:example_branch_labels
+[2025-10-24T18:47:26.556-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:26.555-0400] {override.py:1900} INFO - Created Permission View: can read on DAG Run:example_branch_labels
+[2025-10-24T18:47:26.559-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:26.559-0400] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:example_branch_labels
+[2025-10-24T18:47:26.562-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:26.562-0400] {override.py:1900} INFO - Created Permission View: can create on DAG Run:example_branch_labels
+[2025-10-24T18:47:26.563-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:26.562-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:47:26.568-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:26.568-0400] {dag.py:3262} INFO - Creating ORM DAG for example_branch_labels
+[2025-10-24T18:47:26.573-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:26.573-0400] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T18:47:26.580-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py took 0.147 seconds
+[2025-10-24T18:50:42.187-0400] {processor.py:186} INFO - Started process (PID=31234) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-10-24T18:50:42.188-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-10-24T18:50:42.189-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:42.189-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-10-24T18:50:42.195-0400] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-10-24T18:50:42.246-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:42.246-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:50:42.255-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:42.255-0400] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T18:50:42.266-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py took 0.080 seconds
+[2025-10-24T18:53:55.892-0400] {processor.py:186} INFO - Started process (PID=32099) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-10-24T18:53:55.893-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py for tasks to queue
+[2025-10-24T18:53:55.894-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:53:55.894-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-10-24T18:53:55.899-0400] {processor.py:925} INFO - DAG(s) 'example_branch_labels' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py
+[2025-10-24T18:53:55.952-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:53:55.951-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:53:55.961-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:53:55.961-0400] {dag.py:4180} INFO - Setting next_dagrun for example_branch_labels to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T18:53:55.972-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_branch_labels.py took 0.081 seconds

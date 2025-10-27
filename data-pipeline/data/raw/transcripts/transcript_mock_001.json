@@ -1,0 +1,31 @@
+{
+  "content": "At GitLab, we believe in an all-remote culture that enables team members to work from anywhere in the world. Our values include collaboration, results, efficiency, diversity, iteration, and transparency. These values guide everything we do, from how we build our product to how we interact with each other. Remote work isn't just about working from home; it's about creating an inclusive environment where everyone can contribute their best work regardless of location. We use asynchronous communication to ensure that no one is left out of important discussions due to timezone differences. Our handbook-first approach means that everything is documented, making it easy for new team members to get up to speed quickly.",
+  "segments": [
+    {
+      "start_time": 0,
+      "end_time": 60,
+      "text": "At GitLab, we believe in an all-remote culture that enables team members to work from anywhere in the world. Our values include collaboration, results, efficiency, diversity, iteration, and transparency. These values guide everything we do, from how we build our product to how we interact with each other. Remote work isn't just about working from home; it's ",
+      "word_count": 57
+    },
+    {
+      "start_time": 60,
+      "end_time": 120,
+      "text": "about creating an inclusive environment where everyone can contribute their best work regardless of location. We use asynchronous communication to ensure that no one is left out of important discussions due to timezone differences. Our handbook-first approach means that everything is documented, making it easy for new team members to get up to speed quickly.",
+      "word_count": 55
+    }
+  ],
+  "metadata": {
+    "video_id": "mock_001",
+    "title": "GitLab Remote Culture and Values",
+    "url": "https://youtube.com/watch?v=mock_001",
+    "fetched_at": "2025-10-24T18:32:47.729320",
+    "source": "youtube_mock"
+  },
+  "transcript_info": {
+    "duration_seconds": 120,
+    "language": "en",
+    "segment_count": 2,
+    "total_words": 112,
+    "is_mock": true
+  }
+}

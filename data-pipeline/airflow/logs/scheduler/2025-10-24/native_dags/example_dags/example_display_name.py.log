@@ -1,0 +1,29 @@
+[2025-10-24T18:47:04.618-0400] {processor.py:186} INFO - Started process (PID=30216) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2025-10-24T18:47:04.618-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py for tasks to queue
+[2025-10-24T18:47:04.619-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:04.619-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2025-10-24T18:47:04.644-0400] {processor.py:925} INFO - DAG(s) 'example_display_name' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2025-10-24T18:47:04.748-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:04.747-0400] {override.py:1900} INFO - Created Permission View: can read on DAG:example_display_name
+[2025-10-24T18:47:04.753-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:04.753-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG:example_display_name
+[2025-10-24T18:47:04.756-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:04.756-0400] {override.py:1900} INFO - Created Permission View: can edit on DAG:example_display_name
+[2025-10-24T18:47:04.760-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:04.760-0400] {override.py:1900} INFO - Created Permission View: can read on DAG Run:example_display_name
+[2025-10-24T18:47:04.763-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:04.762-0400] {override.py:1900} INFO - Created Permission View: can create on DAG Run:example_display_name
+[2025-10-24T18:47:04.765-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:04.765-0400] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:example_display_name
+[2025-10-24T18:47:04.768-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:04.768-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:example_display_name
+[2025-10-24T18:47:04.768-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:04.768-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:47:04.776-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:04.776-0400] {dag.py:3262} INFO - Creating ORM DAG for example_display_name
+[2025-10-24T18:47:04.776-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:47:04.776-0400] {dag.py:4180} INFO - Setting next_dagrun for example_display_name to None, run_after=None
+[2025-10-24T18:47:04.786-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py took 0.170 seconds
+[2025-10-24T18:49:12.347-0400] {processor.py:186} INFO - Started process (PID=30824) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2025-10-24T18:49:12.348-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py for tasks to queue
+[2025-10-24T18:49:12.349-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:49:12.349-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2025-10-24T18:49:12.374-0400] {processor.py:925} INFO - DAG(s) 'example_display_name' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2025-10-24T18:49:12.421-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:49:12.420-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:49:12.426-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:49:12.426-0400] {dag.py:4180} INFO - Setting next_dagrun for example_display_name to None, run_after=None
+[2025-10-24T18:49:12.438-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py took 0.092 seconds
+[2025-10-24T18:52:24.544-0400] {processor.py:186} INFO - Started process (PID=31671) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2025-10-24T18:52:24.546-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py for tasks to queue
+[2025-10-24T18:52:24.547-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:52:24.547-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2025-10-24T18:52:24.571-0400] {processor.py:925} INFO - DAG(s) 'example_display_name' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py
+[2025-10-24T18:52:24.621-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:52:24.621-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:52:24.627-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:52:24.627-0400] {dag.py:4180} INFO - Setting next_dagrun for example_display_name to None, run_after=None
+[2025-10-24T18:52:24.637-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_display_name.py took 0.094 seconds

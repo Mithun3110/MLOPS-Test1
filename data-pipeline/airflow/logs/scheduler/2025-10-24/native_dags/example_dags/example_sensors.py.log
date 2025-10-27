@@ -1,0 +1,50 @@
+[2025-10-24T18:46:25.978-0400] {processor.py:186} INFO - Started process (PID=30059) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:46:25.979-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-10-24T18:46:25.980-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:46:25.980-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:46:25.990-0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:46:26.580-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:46:26.580-0400] {override.py:1900} INFO - Created Permission View: can read on DAG:example_sensors
+[2025-10-24T18:46:26.585-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:46:26.585-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG:example_sensors
+[2025-10-24T18:46:26.588-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:46:26.588-0400] {override.py:1900} INFO - Created Permission View: can edit on DAG:example_sensors
+[2025-10-24T18:46:26.592-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:46:26.592-0400] {override.py:1900} INFO - Created Permission View: can read on DAG Run:example_sensors
+[2025-10-24T18:46:26.595-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:46:26.595-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:example_sensors
+[2025-10-24T18:46:26.598-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:46:26.598-0400] {override.py:1900} INFO - Created Permission View: can create on DAG Run:example_sensors
+[2025-10-24T18:46:26.600-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:46:26.600-0400] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:example_sensors
+[2025-10-24T18:46:26.601-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:46:26.601-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:46:26.607-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:46:26.607-0400] {dag.py:3262} INFO - Creating ORM DAG for example_sensors
+[2025-10-24T18:46:26.608-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:46:26.608-0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-10-24T18:46:26.617-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.640 seconds
+[2025-10-24T18:48:35.532-0400] {processor.py:186} INFO - Started process (PID=30658) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:48:35.534-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-10-24T18:48:35.535-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:48:35.534-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:48:35.544-0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:48:36.019-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:48:36.019-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:48:36.025-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:48:36.025-0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-10-24T18:48:36.034-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.504 seconds
+[2025-10-24T18:50:14.813-0400] {processor.py:186} INFO - Started process (PID=31104) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:50:14.815-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-10-24T18:50:14.816-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:14.816-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:50:14.826-0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:50:15.366-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:15.366-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:50:15.374-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:50:15.374-0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-10-24T18:50:15.386-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.575 seconds
+[2025-10-24T18:51:50.562-0400] {processor.py:186} INFO - Started process (PID=31518) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:51:50.564-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-10-24T18:51:50.564-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:51:50.564-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:51:50.574-0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:51:51.046-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:51:51.046-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:51:51.051-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:51:51.051-0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-10-24T18:51:51.061-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.501 seconds
+[2025-10-24T18:53:28.169-0400] {processor.py:186} INFO - Started process (PID=31961) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:53:28.171-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-10-24T18:53:28.171-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:53:28.171-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:53:28.180-0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T18:53:28.660-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:53:28.660-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:53:28.666-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:53:28.666-0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-10-24T18:53:28.675-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.508 seconds
+[2025-10-24T19:57:31.405-0400] {processor.py:186} INFO - Started process (PID=32440) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T19:57:31.407-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-10-24T19:57:31.407-0400] {logging_mixin.py:190} INFO - [2025-10-24T19:57:31.407-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T19:57:31.417-0400] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py
+[2025-10-24T19:57:31.888-0400] {logging_mixin.py:190} INFO - [2025-10-24T19:57:31.887-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T19:57:31.893-0400] {logging_mixin.py:190} INFO - [2025-10-24T19:57:31.893-0400] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-10-24T19:57:31.903-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/example_sensors.py took 0.499 seconds

@@ -1,0 +1,50 @@
+[2025-10-24T18:45:48.656-0400] {processor.py:186} INFO - Started process (PID=29905) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:45:48.657-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-10-24T18:45:48.657-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:48.657-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:45:48.662-0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:45:48.760-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:48.759-0400] {override.py:1900} INFO - Created Permission View: can read on DAG:tutorial
+[2025-10-24T18:45:48.764-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:48.764-0400] {override.py:1900} INFO - Created Permission View: can edit on DAG:tutorial
+[2025-10-24T18:45:48.767-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:48.767-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG:tutorial
+[2025-10-24T18:45:48.771-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:48.771-0400] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:tutorial
+[2025-10-24T18:45:48.773-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:48.773-0400] {override.py:1900} INFO - Created Permission View: can read on DAG Run:tutorial
+[2025-10-24T18:45:48.776-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:48.776-0400] {override.py:1900} INFO - Created Permission View: can create on DAG Run:tutorial
+[2025-10-24T18:45:48.779-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:48.779-0400] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:tutorial
+[2025-10-24T18:45:48.779-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:48.779-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:45:48.786-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:48.786-0400] {dag.py:3262} INFO - Creating ORM DAG for tutorial
+[2025-10-24T18:45:48.790-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:45:48.790-0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T18:45:48.799-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py took 0.145 seconds
+[2025-10-24T18:48:01.675-0400] {processor.py:186} INFO - Started process (PID=30497) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:48:01.677-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-10-24T18:48:01.678-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:48:01.678-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:48:01.682-0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:48:01.730-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:48:01.730-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:48:01.740-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:48:01.739-0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T18:48:01.750-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py took 0.076 seconds
+[2025-10-24T18:49:38.854-0400] {processor.py:186} INFO - Started process (PID=30950) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:49:38.855-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-10-24T18:49:38.856-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:49:38.856-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:49:38.861-0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:49:38.916-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:49:38.916-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:49:38.927-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:49:38.927-0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T18:49:38.940-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py took 0.088 seconds
+[2025-10-24T18:51:14.825-0400] {processor.py:186} INFO - Started process (PID=31370) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:51:14.826-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-10-24T18:51:14.827-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:51:14.827-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:51:14.832-0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:51:14.883-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:51:14.883-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:51:14.894-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:51:14.894-0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T18:51:14.906-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py took 0.082 seconds
+[2025-10-24T18:52:53.137-0400] {processor.py:186} INFO - Started process (PID=31797) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:52:53.139-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-10-24T18:52:53.139-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:52:53.139-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:52:53.145-0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T18:52:53.198-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:52:53.198-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T18:52:53.208-0400] {logging_mixin.py:190} INFO - [2025-10-24T18:52:53.208-0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T18:52:53.219-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py took 0.084 seconds
+[2025-10-24T19:53:03.455-0400] {processor.py:186} INFO - Started process (PID=32275) to work on /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T19:53:03.456-0400] {processor.py:914} INFO - Processing file /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-10-24T19:53:03.457-0400] {logging_mixin.py:190} INFO - [2025-10-24T19:53:03.456-0400] {dagbag.py:588} INFO - Filling up the DagBag from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T19:53:03.461-0400] {processor.py:925} INFO - DAG(s) 'tutorial' retrieved from /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py
+[2025-10-24T19:53:03.511-0400] {logging_mixin.py:190} INFO - [2025-10-24T19:53:03.511-0400] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-24T19:53:03.521-0400] {logging_mixin.py:190} INFO - [2025-10-24T19:53:03.521-0400] {dag.py:4180} INFO - Setting next_dagrun for tutorial to 2025-10-23 00:00:00+00:00, run_after=2025-10-24 00:00:00+00:00
+[2025-10-24T19:53:03.531-0400] {processor.py:208} INFO - Processing /Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/airflow/example_dags/tutorial.py took 0.077 seconds
